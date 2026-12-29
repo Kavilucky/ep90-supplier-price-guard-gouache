@@ -1,0 +1,15 @@
+Эпизод 90. Письмо под стопкой заказов
+
+1. Распакуйте архив. Откройте README.md и терминал в папке с prices.py.
+2. С Python 3.11+ выполните python prices.py check typo.csv. Получите предупреждение о лишнем нуле.
+3. Выполните python prices.py check price.csv. Скопируйте идентификатор предложения и передайте его команде python prices.py approve ИДЕНТИФИКАТОР.
+4. Проверьте итог командой python prices.py show. Закупка 1 100 ₽, розница 1 250 ₽.
+5. Для почты и Telegram используйте раздел «Тестовый сервер» в README. Подключение к магазину требует своего адаптера.
+
+ИСХОДНИКИ
+Репозиторий этого набора на GitHub: https://github.com/Kavilucky/ep90-supplier-price-guard-gouache
+git clone https://github.com/Kavilucky/ep90-supplier-price-guard-gouache.git
+
+Вопросы и внедрение под ключ
+Канал @ByteAutomate_AI
+Контакт @konstantin_100
